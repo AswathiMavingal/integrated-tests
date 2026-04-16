@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "lib": ["esnext", "dom"],
+    "types": ["cypress"], 
+    "moduleResolution": "node",
+    "skipLibCheck": true,
+     "ignoreDeprecations": "6.0",
+    
+    "esModuleInterop": true,
+     "module": "CommonJS",
+    "target": "ESNext",
+  },
+  "include": ["**/*.ts",
+    "cypress/projects/**/*.cy.ts", 
+    "cypress/support/e2e.ts"]
+}

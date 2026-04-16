@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "lib": ["esnext", "dom"],
+    "types": ["cypress"], 
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "baseUrl": ".",   // ✅ ADD THIS
+    "paths": {},      // ✅ ADD THIS (even empty)
+    "ignoreDeprecations": "6.0",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "noEmit": true,
+     "module": "CommonJS",
+    "target": "ESNext",
+  },
+  "include": ["cypress/**/*.ts"]
+}
